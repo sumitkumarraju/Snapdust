@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Snapdust · Camera studio</title
+  ><link rel="stylesheet" href="style.css" />
+  <main>
+    <header>
+      <h1><span>✦</span> Snapdust</h1>
+      <small id="badge">Demo</small><button id="camera">Start camera</button>
+    </header>
+    <canvas width="960" height="540" aria-label="Camera preview"></canvas>
+    <nav aria-label="Background">
+      <button aria-pressed="true">🛸 Night shift</button
+      ><button>🍕 Pizza cats</button><button>🐡 Reef</button
+      ><button>＋ Your video</button>
+    </nav>
+    <input id="file" type="file" accept="video/*" hidden />
+    <section>
+      <button id="snap" aria-pressed="false">Enable snaps</button
+      ><label>Sensitivity <input type="range" id="level" value="65" /></label>
+      <button id="record">Record clip</button
+      ><button class="primary" id="dust">Turn to dust</button>
+    </section>
+    <footer>
+      <output>Try the demo or start your front camera.</output
+      ><kbd>Shift + D</kbd>
+    </footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</html>

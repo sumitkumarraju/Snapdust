@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Snapdust for calls",
+  "version": "0.1.0",
+  "description": "Opt-in camera effects for WhatsApp Web and Google Meet. Processing runs locally.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html" },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*", "https://meet.google.com/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    },
+    {
+      "matches": ["https://web.whatsapp.com/*", "https://meet.google.com/*"],
+      "js": ["camera.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["engine.js", "vendor/*"],
+      "matches": ["https://web.whatsapp.com/*", "https://meet.google.com/*"]
+    }
+  ]
+}

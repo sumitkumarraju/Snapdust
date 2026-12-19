@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><style>
+    body {
+      width: 265px;
+      margin: 18px;
+      color: #f4f6ff;
+      background: #111520;
+      font: 14px system-ui;
+    }
+    h2 {
+      color: #95f3ca;
+      margin: 0;
+    }
+    label,
+    button,
+    select {
+      display: block;
+      margin: 13px 0;
+    }
+    select,
+    button {
+      width: 100%;
+      padding: 9px;
+      border: 0;
+      border-radius: 8px;
+    }
+    button {
+      background: #95f3ca;
+      color: #111;
+      font-weight: bold;
+    }
+    p {
+      color: #bcc4d7;
+    }
+    input {
+      accent-color: #95f3ca;
+    }
+  </style>
+  <h2>✦ Snapdust</h2>
+  <label
+    ><input type="checkbox" id="enabled" /> Effects on both call sites</label
+  >
+  <select id="scene" aria-label="Scene">
+    <option>Night shift</option>
+    <option>Pizza cats</option>
+    <option>Reef</option>
+  </select>
+  <label><input type="checkbox" id="snaps" /> Detect snaps from call mic</label>
+  <label>Sensitivity <input type="range" id="sensitivity" /></label>
+  <button id="toggle">Vanish / return · Shift + D</button>
+  <output>Open WhatsApp Web or Meet.</output>
+  <p>
+    Choose settings before starting video. Reload the call page after changing
+    effects or enabling snaps. Reloading disconnects a live call.
+  </p>
+  <script src="popup.js"></script>
+</html>
